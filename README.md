@@ -1,2 +1,28 @@
 # photo-to-cartoon-portrait-skill
-AI Photo to Cartoon Portrait Skill - Transform real photos into hand-drawn cartoon comparison portraits.
+
+AI 照片转手绘卡通人像技能，支持原图与卡通效果对比、ins 风拼贴和动态展示。
+
+## 功能
+
+- 将用户上传的照片转换为手绘卡通风格
+- 保留人物五官辨识度
+- 支持通用背景
+- 可添加简约涂鸦和英文装饰
+- 可生成约 3 秒的动态展示视频
+- 输出原图与卡通效果对比图
+
+## 使用方式
+
+1. 上传一张人物照片
+2. 选择卡通风格
+3. 生成卡通效果图
+4. 按需添加拼贴、涂鸦或动态效果
+
+## 文件说明
+
+- `SKILL.md`：技能说明与执行规则
+- `LICENSE`：MIT 开源许可证
+
+## 开源协议
+
+本项目采用 MIT License，可自由使用、修改和分发。
