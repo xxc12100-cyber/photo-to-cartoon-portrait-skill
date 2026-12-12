@@ -1,6 +1,6 @@
 # photo-to-cartoon-portrait-skill
 
-GitHub Skills 集合，收录两类 AI 图片生成技能。每个技能以独立目录存放，目录内 `SKILL.md` 为技能启动文件，`agents/` 为面板显示配置。
+GitHub Skills 集合，收录三类 AI 图片生成技能。每个技能以独立目录存放，目录内 `SKILL.md` 为技能启动文件，`agents/` 为面板显示配置，`references/` 存放提示词库。
 
 ## 技能列表
 
@@ -12,6 +12,10 @@ GitHub Skills 集合，收录两类 AI 图片生成技能。每个技能以独�
 - 目录：`photo-doodle-poster/`
 - 功能：基于单张实拍照片（美食、饮品、商品、人物、静物等），生成“真实摄影主体 + 稚拙简笔涂鸦 + 儿童手写标题”的拙趣手绘风竖版海报，默认 3:4（1080×1440）。
 
+### 3. photo-to-printmaking-illustration（实景水彩风格化）
+- 目录：`photo-to-printmaking-illustration/`
+- 功能：把实拍照片做上下双宫格对比——上图完整保留实景原图，下图提取中心主体转成水彩/手绘插画，居中留白不铺满，下方配与画面意境对应的英文短句；可追加仅让插画部分动起来的 5 秒动态短片。通用提示词见 `references/prompts.md`。
+
 ## 目录结构
 
 ```text
@@ -19,8 +23,15 @@ GitHub Skills 集合，收录两类 AI 图片生成技能。每个技能以独�
 ├── README.md
 ├── LICENSE
 ├── SKILL.md                          # 卡通人像技能
-└── photo-doodle-poster/
-    ├── SKILL.md                      # 拙趣涂鸦海报技能
+├── photo-doodle-poster/
+│   ├── SKILL.md                      # 拙趣涂鸦海报技能
+│   └── agents/
+│       ├── doubao.yaml
+│       └── openai.yaml
+└── photo-to-printmaking-illustration/
+    ├── SKILL.md                      # 实景水彩风格化技能
+    ├── references/
+    │   └── prompts.md               # 双宫格对比图 / 动态视频提示词库
     └── agents/
         ├── doubao.yaml
         └── openai.yaml
@@ -29,8 +40,8 @@ GitHub Skills 集合，收录两类 AI 图片生成技能。每个技能以独�
 ## 使用方式
 
 1. 在支持 Skills 导入的 AI 平台选择本仓库地址。
-2. 平台读取对应技能目录下的 `SKILL.md` 作为启动文件。
-3. 上传一张实拍照片，按技能规则生成对应风格海报。
+2. 平台读取对应技能目录下的 `SKILL.md` 作为启动文件，提示词库见各技能 `references/`。
+3. 上传一张实拍照片，按技能规则生成对应风格作品。
 
 ## 开源协议
 

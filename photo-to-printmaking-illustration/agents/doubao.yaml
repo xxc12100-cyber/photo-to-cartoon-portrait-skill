@@ -1,0 +1,7 @@
+interface:
+  display_name: "实景水彩风格化"
+  short_description: "照片做上下对比：上图实景原图，下图水彩风格化插画，再生成会动的live短片"
+  default_prompt: "使用 $photo-to-printmaking-illustration 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
