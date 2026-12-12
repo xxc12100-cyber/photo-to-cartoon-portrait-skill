@@ -1,0 +1,7 @@
+interface:
+  display_name: "拙趣涂鸦海报"
+  short_description: "实拍照片转简笔涂鸦手写标题海报"
+  default_prompt: "使用 $photo-doodle-poster 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
