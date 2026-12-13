@@ -1,6 +1,6 @@
 # photo-to-cartoon-portrait-skill
 
-GitHub Skills 集合，收录三类 AI 图片生成技能。每个技能以独立目录存放，目录内 `SKILL.md` 为技能启动文件，`agents/` 为面板显示配置，`references/` 存放提示词库。
+GitHub Skills 集合，收录四类 AI 图片生成技能。每个技能以独立目录存放，目录内 `SKILL.md` 为技能启动文件，`agents/` 为面板显示配置，`references/` 存放提示词库。
 
 ## 技能列表
 
@@ -16,6 +16,10 @@ GitHub Skills 集合，收录三类 AI 图片生成技能。每个技能以独�
 - 目录：`photo-to-printmaking-illustration/`
 - 功能：把实拍照片做上下双宫格对比——上图完整保留实景原图，下图提取中心主体转成水彩/手绘插画，居中留白不铺满，下方配与画面意境对应的英文短句；可追加仅让插画部分动起来的 5 秒动态短片。通用提示词见 `references/prompts.md`。
 
+### 4. apple-christmas-collage（苹果圣诞拼贴）
+- 目录：`apple-christmas-collage/`
+- 功能：把 4 张照片嵌入完整红苹果三段式拼贴海报——上段放标题、中段 2×2 四宫格照片、下段放英文短句，四周配圣诞手绘装饰，默认 3:4（1080×1440）。通用提示词见 `references/prompt.md`。
+
 ## 目录结构
 
 ```text
@@ -28,10 +32,17 @@ GitHub Skills 集合，收录三类 AI 图片生成技能。每个技能以独�
 │   └── agents/
 │       ├── doubao.yaml
 │       └── openai.yaml
-└── photo-to-printmaking-illustration/
-    ├── SKILL.md                      # 实景水彩风格化技能
+├── photo-to-printmaking-illustration/
+│   ├── SKILL.md                      # 实景水彩风格化技能
+│   ├── references/
+│   │   └── prompts.md                # 双宫格对比图 / 动态视频提示词库
+│   └── agents/
+│       ├── doubao.yaml
+│       └── openai.yaml
+└── apple-christmas-collage/
+    ├── SKILL.md                      # 苹果圣诞拼贴技能
     ├── references/
-    │   └── prompts.md               # 双宫格对比图 / 动态视频提示词库
+    │   └── prompt.md                  # 四宫格拼贴提示词库
     └── agents/
         ├── doubao.yaml
         └── openai.yaml
@@ -41,7 +52,7 @@ GitHub Skills 集合，收录三类 AI 图片生成技能。每个技能以独�
 
 1. 在支持 Skills 导入的 AI 平台选择本仓库地址。
 2. 平台读取对应技能目录下的 `SKILL.md` 作为启动文件，提示词库见各技能 `references/`。
-3. 上传一张实拍照片，按技能规则生成对应风格作品。
+3. 按技能要求上传照片，按规则生成对应风格作品。
 
 ## 开源协议
 

@@ -1,0 +1,7 @@
+interface:
+  display_name: "苹果圣诞拼贴"
+  short_description: "4 张照片嵌入苹果三段式圣诞拼贴海报"
+  default_prompt: "使用 $apple-christmas-collage 帮我把 4 张照片做成圣诞拼贴海报"
+
+policy:
+  allow_implicit_invocation: true
