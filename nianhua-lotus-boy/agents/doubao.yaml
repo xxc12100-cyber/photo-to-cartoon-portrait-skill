@@ -1,0 +1,7 @@
+interface:
+  display_name: "莲花童子"
+  short_description: "人物照片转单人莲花童子年画娃娃，连生贵子主题"
+  default_prompt: "使用 $nianhua-lotus-boy 帮我把人物照片做成莲花童子年画"
+
+policy:
+  allow_implicit_invocation: true

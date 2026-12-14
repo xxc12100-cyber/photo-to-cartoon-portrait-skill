@@ -1,0 +1,7 @@
+interface:
+  display_name: "锦鲤送财"
+  short_description: "人物照片转单人抱锦鲤年画娃娃，年年有余招财主题"
+  default_prompt: "使用 $nianhua-koi-wealth 帮我把人物照片做成锦鲤送财年画"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "迎春贺喜"
+  short_description: "人物照片转单人迎春贺喜年画娃娃，迎春纳福主题"
+  default_prompt: "使用 $nianhua-spring-welcome 帮我把人物照片做成迎春贺喜年画"
+
+policy:
+  allow_implicit_invocation: true

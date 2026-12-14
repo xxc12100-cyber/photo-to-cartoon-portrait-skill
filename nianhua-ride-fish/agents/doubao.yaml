@@ -1,0 +1,7 @@
+interface:
+  display_name: "骑鱼纳福"
+  short_description: "人物照片转单人骑鱼年画娃娃，吉庆有余主题"
+  default_prompt: "使用 $nianhua-ride-fish 帮我把人物照片做成骑鱼纳福年画"
+
+policy:
+  allow_implicit_invocation: true

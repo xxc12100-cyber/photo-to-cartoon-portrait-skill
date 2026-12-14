@@ -1,0 +1,7 @@
+interface:
+  display_name: "骑羊献瑞"
+  short_description: "人物照片转单人骑羊年画娃娃，三阳开泰羊年主题"
+  default_prompt: "使用 $nianhua-ride-sheep 帮我把人物照片做成骑羊献瑞年画"
+
+policy:
+  allow_implicit_invocation: true
