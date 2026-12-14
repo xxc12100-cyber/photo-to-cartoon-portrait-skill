@@ -1,6 +1,6 @@
 # photo-to-cartoon-portrait-skill
 
-GitHub Skills 集合，收录四类 AI 图片生成技能。每个技能以独立目录存放，目录内 `SKILL.md` 为技能启动文件，`agents/` 为面板显示配置，`references/` 存放提示词库。
+GitHub Skills 集合，收录五类 AI 图片生成技能。每个技能以独立目录存放，目录内 `SKILL.md` 为技能启动文件，`agents/` 为面板显示配置，`references/` 存放提示词库。
 
 ## 技能列表
 
@@ -19,6 +19,10 @@ GitHub Skills 集合，收录四类 AI 图片生成技能。每个技能以独�
 ### 4. apple-christmas-collage（苹果圣诞拼贴）
 - 目录：`apple-christmas-collage/`
 - 功能：把 4 张照片嵌入完整红苹果三段式拼贴海报——上段放标题、中段 2×2 四宫格照片、下段放英文短句，四周配圣诞手绘装饰，默认 3:4（1080×1440）。通用提示词见 `references/prompt.md`。
+
+### 5. door-god-nianhua（年画门神）
+- 目录：`door-god-nianhua/`
+- 功能：把宠物 / 人物照片转成中国传统年画门神形象，金色鱼鳞铠甲、盔头翎羽、毛绒袖口、飘带腰牌，红底洒金，顶部吉祥大字与竖排吉祥语；支持单人居中或成对分立。通用提示词见 `references/prompt.md`。
 
 ## 目录结构
 
@@ -39,10 +43,17 @@ GitHub Skills 集合，收录四类 AI 图片生成技能。每个技能以独�
 │   └── agents/
 │       ├── doubao.yaml
 │       └── openai.yaml
-└── apple-christmas-collage/
-    ├── SKILL.md                      # 苹果圣诞拼贴技能
+├── apple-christmas-collage/
+│   ├── SKILL.md                      # 苹果圣诞拼贴技能
+│   ├── references/
+│   │   └── prompt.md                  # 四宫格拼贴提示词库
+│   └── agents/
+│       ├── doubao.yaml
+│       └── openai.yaml
+└── door-god-nianhua/
+    ├── SKILL.md                      # 年画门神技能
     ├── references/
-    │   └── prompt.md                  # 四宫格拼贴提示词库
+    │   └── prompt.md                 # 单人 / 成对门神提示词库
     └── agents/
         ├── doubao.yaml
         └── openai.yaml

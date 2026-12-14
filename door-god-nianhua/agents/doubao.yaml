@@ -1,0 +1,7 @@
+interface:
+  display_name: "年画门神"
+  short_description: "宠物 / 人物转传统红金门神年画"
+  default_prompt: "使用 $door-god-nianhua 帮我把照片做成年画门神"
+
+policy:
+  allow_implicit_invocation: true
