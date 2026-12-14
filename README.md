@@ -1,6 +1,6 @@
 # photo-to-cartoon-portrait-skill
 
-GitHub Skills 集合，收录五类 AI 图片生成技能。每个技能以独立目录存放，目录内 `SKILL.md` 为技能启动文件，`agents/` 为面板显示配置，`references/` 存放提示词库。
+GitHub Skills 集合，收录六类 AI 图片生成技能。每个技能以独立目录存放，目录内 `SKILL.md` 为技能启动文件，`agents/` 为面板显示配置，`references/` 存放提示词库。
 
 ## 技能列表
 
@@ -23,6 +23,10 @@ GitHub Skills 集合，收录五类 AI 图片生成技能。每个技能以独�
 ### 5. door-god-nianhua（年画门神）
 - 目录：`door-god-nianhua/`
 - 功能：把宠物 / 人物照片转成中国传统年画门神形象，金色鱼鳞铠甲、盔头翎羽、毛绒袖口、飘带腰牌，红底洒金，顶部吉祥大字与竖排吉祥语；支持单人居中或成对分立。通用提示词见 `references/prompt.md`。
+
+### 6. nianhua-wawa-doll（年画娃娃）
+- 目录：`nianhua-wawa-doll/`
+- 功能：把人物照片转成单人传统年画胖娃娃，红金锦缎、朱砂笑眼，内置六类吉祥主题：骑羊献瑞、锦鲤送财、莲花童子、迎春贺喜、骑鱼纳福、牡丹富贵，可叠加羊年生肖氛围。通用提示词见 `references/prompt.md`。
 
 ## 目录结构
 
@@ -50,10 +54,17 @@ GitHub Skills 集合，收录五类 AI 图片生成技能。每个技能以独�
 │   └── agents/
 │       ├── doubao.yaml
 │       └── openai.yaml
-└── door-god-nianhua/
-    ├── SKILL.md                      # 年画门神技能
+├── door-god-nianhua/
+│   ├── SKILL.md                      # 年画门神技能
+│   ├── references/
+│   │   └── prompt.md                  # 单人 / 成对门神提示词库
+│   └── agents/
+│       ├── doubao.yaml
+│       └── openai.yaml
+└── nianhua-wawa-doll/
+    ├── SKILL.md                      # 年画娃娃技能
     ├── references/
-    │   └── prompt.md                 # 单人 / 成对门神提示词库
+    │   └── prompt.md                 # 六类单人娃娃主题提示词库
     └── agents/
         ├── doubao.yaml
         └── openai.yaml
